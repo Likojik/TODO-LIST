@@ -1,0 +1,65 @@
+h1, h2{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 60px;
+}
+.TODONAME{
+  text-align: center;
+}
+p{
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 35px;
+}
+.Cell{
+  text-align: center;
+}
+.CellCont{
+  border: 5px solid black;
+  width: auto;
+  height: 40px;
+  margin-top: 50px;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+}
+.mainDIV{
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  
+}
+.inputList{
+  width: 500px;
+  height: 100%;
+  font-size: 40px;
+  text-align: center;
+  outline: none;
+  border-style: outset;
+  border: 2px solid black;
+}
+.inputList:hover{
+  box-shadow: 0 0 10px rgb(74, 0, 143);
+}
+.inputBaton{
+  width: 100%;
+  height: 100%;
+  font-size: 40px;
+  outline: none;
+  border: 2px solid black;
+}
+.inputBaton:hover{
+  box-shadow: 0 0 10px rgb(74, 0, 143);
+}
+.inputDIV{
+  border: 1px solid black;
+  width: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+body{
+  background-color: rgb(157, 165, 162);
+}
